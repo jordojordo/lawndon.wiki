@@ -22,6 +22,7 @@
 - 4X M4 Lock Nuts (optional)
 - 4X M8 Lock Nuts (optional)
 - 4-5kg PLA
+- 16AWG and 20AWG wire
 
 ## Printer Settings
 
