@@ -14,8 +14,8 @@
 - 8X 4mm [Steel Rods](https://www.amazon.com/gp/product/B082ZP1XPJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1) (gearbox axles)
   - 4X 100mm
   - 4X 90mm
-- 24X 4mm*11mm*4mm [Flanged Ball Bearings](https://www.amazon.com/gp/product/B0D7BR73QJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1) (Gear bearings)
-- 16X 22mm*8mm*7mm [skateboard bearings](https://www.amazon.com/gp/product/B07R7PR72H/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) (Axle bearings)
+- 24X 4mm\*11mm\*4mm [Flanged Ball Bearings](https://www.amazon.com/gp/product/B0D7BR73QJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1) (Gear bearings)
+- 16X 22mm\*8mm\*7mm [skateboard bearings](https://www.amazon.com/gp/product/B07R7PR72H/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) (Axle bearings)
 - 503 [Music Wire](https://www.amazon.com/K-S-Precision-Metals-503/dp/B0006MZNA4) .055 X 36IN 
   - 100mm segments, segments per track depend on mower length
   - 8 pieces of 36” wire total
