@@ -2,6 +2,8 @@
 
 ## Materials Needed
 
+- 1X [Lawn mower chasis](https://www.ebay.com/sch/i.html?_nkw=RYOBI+18V+16%22+mower)
+  - I used a Ryobi 16in 18V mower that someone was throwing out! It had a brushed motor so I replaced it with the brushless one mentioned below. 
 - 4X 5010 Brushless Motor [360KV 2-6S](https://www.rctimer.com/rctimer-5010-360kv-multicopter-brushless-motor-p0233.html)
 - 4X 30A Multi-directional [ESCs](https://www.amazon.com/RC-Brushless-Electric-Controller-bullet/dp/B0C5RYKSV2?th=1)
 - 1X 18V Brushless Motor for [lawn mowers](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p3519243.m570.l1313&_nkw=OEM+Parts+18V+Brushless+Motor+Assy+Ryobi+16+in.+18V+P1109+Cordless+Lawn+Mower&_sacat=0)
