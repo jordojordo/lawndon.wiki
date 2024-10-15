@@ -17,9 +17,6 @@
 - 503 [Music Wire](https://www.amazon.com/K-S-Precision-Metals-503/dp/B0006MZNA4) .055 X 36IN 
   - 100mm segments, segments per track depend on mower length
   - 8 pieces of 36” wire total
-- 4X M3*12mm 304 stainless steel Hex Hexagon Socket Cap Head Self-tapping Screw 
-- 4X M3*16mm 304 stainless steel Hex Hexagon Socket Cap Head Self-tapping Screw
-
 - 8X M3X8mm [Flat head screws](https://www.amazon.com/uxcell-M3x8mm-Machine-Stainless-Fasteners/dp/B07WMGF5B6)
 - 16X M3X18mm [Flat head screws](https://www.amazon.com/gp/product/B0CQLQTY9P/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1)
 - 16X M4X10mm [Flat head screws](https://www.amazon.com/gp/product/B09L1635J4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1)
