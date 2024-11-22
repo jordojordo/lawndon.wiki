@@ -9,6 +9,10 @@ Lawndon is still in the prototyping stage so the construction is subject to chan
 You can see an indoor test in my garage here:
 https://youtube.com/shorts/_FVFwUsNeSw?feature=share
 
+- New chassis and 4x4 drive
+
+![IMG_4478](https://github.com/user-attachments/assets/435c8708-c388-48ae-8f96-aa870da2bea3)
+
 
 
 
