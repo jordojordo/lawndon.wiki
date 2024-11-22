@@ -1,5 +1,17 @@
 Lawndon is still in the prototyping stage so the construction is subject to changes - But as it stands, I should at least show a working mower!
 
+## Nov. 22nd 2024
+
+- Added initial work for UWB localization
+  - Includes Anchor and Tag calibration scripts
+  - Server and UI to display localization relative to anchors
+
+You can see an indoor test in my garage here:
+https://youtube.com/shorts/_FVFwUsNeSw?feature=share
+
+
+
+
 ## Nov. 24th 2023
 
 - Equipped with bi-directional ESCs and added a third axle for proper track strength:
